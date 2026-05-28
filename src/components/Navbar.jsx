@@ -32,7 +32,7 @@ const Navbar = () => {
       <div className="nav-container">
         {/* Brand Logo */}
         <Link to="/" className="nav-logo">
-          AURA
+          Bespoke Furniture
         </Link>
 
         {/* Desktop Navigation Links */}

@@ -9,7 +9,7 @@ const Footer = () => {
       <div className="footer-top">
         <div className="footer-brand-col">
           <Link to="/" className="footer-logo">
-            AURA
+            Bespoke Furniture
           </Link>
           <p className="footer-desc">
             Bespoke furniture crafted at the intersection of cinematic design, ergonomic precision, and heirloom longevity. Designed for modern luxury.
@@ -41,15 +41,15 @@ const Footer = () => {
           <h4 className="footer-title">Consultation</h4>
           <p className="footer-info">
             Mon - Fri: 9:00 AM - 6:00 PM EST<br />
-            custom@auradesign.com<br />
-            +1 (800) 555-AURA
+            custom@bespokefurniture.com<br />
+            +1 (800) 555-BESPOKE
           </p>
         </div>
       </div>
 
       <div className="footer-bottom">
         <p className="footer-copyright">
-          &copy; {currentYear} AURA Design. All rights reserved. Built with passion & elegance.
+          &copy; {currentYear} Bespoke Furniture Design. All rights reserved. Built with passion & elegance.
         </p>
         <div className="footer-credit">
           Designed for Luxury Tech Spaces

@@ -3,7 +3,6 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css';
 
 // Components
-import Preloader from './components/Preloader';
 import CustomCursor from './components/CustomCursor';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -19,9 +18,6 @@ function App() {
   return (
     <Router>
       <div className="app-wrapper">
-        {/* Preloader overlay */}
-        <Preloader />
-
         {/* Ambient custom cursor rim lighting effects */}
         <CustomCursor />
 

@@ -27,7 +27,7 @@ const Customizer = () => {
 
   // Saved Configurations Ledger (Bespoke Vault)
   const [vaultItems, setVaultItems] = useState(() => {
-    const saved = localStorage.getItem('aura_vault');
+    const saved = localStorage.getItem('bespoke_vault');
     return saved ? JSON.parse(saved) : [];
   });
 
@@ -114,13 +114,13 @@ const Customizer = () => {
 
     const updated = [newItem, ...vaultItems];
     setVaultItems(updated);
-    localStorage.setItem('aura_vault', JSON.stringify(updated));
+    localStorage.setItem('bespoke_vault', JSON.stringify(updated));
   };
 
   const handleDeleteVaultItem = (id) => {
     const updated = vaultItems.filter(item => item.id !== id);
     setVaultItems(updated);
-    localStorage.setItem('aura_vault', JSON.stringify(updated));
+    localStorage.setItem('bespoke_vault', JSON.stringify(updated));
   };
 
   const handleLoadVaultItem = (item) => {

@@ -69,7 +69,7 @@ const Home = () => {
         <div className="hero-content">
           <span className="hero-tag">BESPOKE LUXURY</span>
           <h1 className="hero-title">
-            The Aura of <br />
+            The Essence of <br />
             <span className="text-gold glow-text">Cinematic Space</span>
           </h1>
           <p className="hero-desc">

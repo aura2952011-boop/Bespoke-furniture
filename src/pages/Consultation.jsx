@@ -85,7 +85,7 @@ const Consultation = () => {
             <div className="general-info-summary">
               <h3>Private Showrooms</h3>
               <p>
-                AURA furniture is curated exclusively for private residence halls, luxury boardrooms, and executive offices.
+                Our bespoke furniture is curated exclusively for private residence halls, luxury boardrooms, and executive offices.
               </p>
               <div className="info-block">
                 <h5>BESPOKE SWATCHES</h5>
@@ -183,7 +183,7 @@ const Consultation = () => {
             <CheckCircle className="success-check-icon text-gold" size={64} />
             <h2>Bespoke Request Initiated</h2>
             <p>
-              Thank you for choosing AURA. Your project details have been securely logged in our bespoke coordination ledger.
+              Thank you for choosing Bespoke Furniture. Your project details have been securely logged in our bespoke coordination ledger.
             </p>
             <div className="success-specs-box">
               <p>
